@@ -3,25 +3,25 @@
 - Nextflow version 20.04.1 build 5335 (does **NOT** work with version 19.01.0)
 - Java version openjdk 11.0.8-internal 2020-07-14
 
-To run the `hybpiper-rbgv-pipeline.nf` pipeline on a Linux system, all you need to install is [Nextflow][1] (requires Java version 8 or later) and [Singularity][2] version 3.2 or later (it might work with earlier versions on Singularity, but I haven’t tested it).
+To run the `yang-and-smith-rbgv-pipeline.nf` pipeline on a Linux system, all you need to install is [Nextflow][1] (requires Java version 8 or later) and [Singularity][2] version 3.2 or later (it might work with earlier versions on Singularity, but I haven’t tested it).
 
 
 1.  I’d recommend installing Singularity via the package manager [conda][3]. 
 2.  Once Singularity is installed, you can download the HybPiper Singularity container (file size 1.89 GB) using the command:
 
-    `singularity pull library://chrisjackson-pellicle/collection/hybpiper-rbgv:latest`. 
+    `singularity pull library://chrisjackson-pellicle/collection/yang_and_smith:latest`. 
 
-3.  Download the HybPiper Nextflow pipeline and its associated config file by cloning this gitgub repo using the command:
+3.  Download the Nextflow pipeline and its associated config file by cloning this gitgub repo using the command:
 
-    `git clone https://github.com/chrisjackson-pellicle/HybPiper-RBGV.git`.
+    `git clone https://github.com/chrisjackson-pellicle/paralogy_resolution_tutorial.git`.
 
-4.  Open the Nextflow config file `hybpiper-rbgv.config` and change the lines:
+4.  Open the Nextflow config file `yang-and-smith-rbgv.config` and change the lines:
 
-    `container = 'library://chrisjackson-pellicle/collection/hybpiper-rbgv:latest'` 
+    `container = 'library://chrisjackson-pellicle/collection/yang_and_smith:latest'` 
 
-    ...to point towards the full path of the `hybpiper-rbgv.sif` container file you’ve just downloaded to your system e.g.
+    ...to point towards the full path of the `yang_and_smith.sif` container file you’ve just downloaded to your system e.g.
 
-    `container = 'file:///home/cjackson/hybpiper-rbgv.sif'`
+    `container = 'file:///home/cjackson/yang_and_smith.sif'`
 
     NOTE the `file://` prefix before the full path name. 
 
@@ -29,24 +29,24 @@ To run the `hybpiper-rbgv-pipeline.nf` pipeline on a Linux system, all you need 
 
     Just run the Nextflow pipeline with the config file as provided i.e. with the line 
 
-    `container = 'library://chrisjackson-pellicle/collection/hybpiper-rbgv:latest'`. 
+    `container = 'library://chrisjackson-pellicle/collection/yang_and_smith:latest'`. 
 
 
 
 **NOTE**: The first time the pipeline is run it will download the Singularity image to a folder in your current working directory called `singularity-images`. The downside of this approach is that if you run the script in another directory (e.g. on a different dataset), you’ll need to download the Singularity image again. So, you’re probably better off manually downloading it, and changing the config file to point towards the full path. 
 
-You can now use the following command to view the help text for the `hybpiper-rbgv-pipeline.nf` pipeline:
+You can now use the following command to view the help text for the `yang-and-smith-rbgv-pipeline.nf` pipeline:
 
-    nextflow run hybpiper-rbgv-pipeline.nf -c hybpiper-rbgv.config
+    nextflow run yang-and-smith-rbgv-pipeline.nf -c yang-and-smith-rbgv.config
 
 See full options [here][4].
 
 You could then run the pipeline using the command e.g.:
 
-    nextflow run hybpiper-rbgv-pipeline.nf -c hybpiper-rbgv.config --illumina_reads_directory reads_for_hybpiper --target_file Angiosperms353_targetSequences.fasta
+    nextflow run yang-and-smith-rbgv-pipeline.nf -c yang-and-smith-rbgv.config --hybpiper_paralogs_directory 11_paralogs --outgroups_file outgroups.fasta --outgroups sesame
 
 
 [1]:https://www.nextflow.io/ "Link to Nextflow website"
 [2]:https://sylabs.io/guides/3.7/admin-guide/installation.html#installation-on-linux "Link to Singularity website"
 [3]:https://anaconda.org/conda-forge/singularity "Link to conda Singularity"
-[4]:https://github.com/chrisjackson-pellicle/HybPiper-RBGV#nextflow-pipeline-options-and-parameters "Link to pipeline options and parameters"
+[4]:https://github.com/chrisjackson-pellicle/paralogy_resolution_tutorial#pipeline-parameters-and-options "Link to pipeline options and parameters"
