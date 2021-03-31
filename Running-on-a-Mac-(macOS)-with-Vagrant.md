@@ -19,9 +19,6 @@ Unfortunately, the [Singularity port][1] for macOS has a [bug](#singularity-for-
 11.  By default, the directory (eg. `yang-and-smith-vagrant-vm`) containing the `Vagrantfile` in your host OS (macOS) will be mounted inside the Vagrant machine at the path `/vagrant/`. So, you can create a subfolder within the directory `yang-and-smith-vagrant-vm` called `data` via Finder, and just drag-and-drop data (e.g. single-gene `.fasta` files folders and outgroup `.fasta` files) into `yang-and-smith-vagrant-vm/data`. These will then be available in the Vagrant machine at `/vagrant/data/`.
 12.  The pipeline script `yang-and-smith-rbgv-pipeline.nf` and its config file `yang-and-smith-rbgv.config` will already be in the `/home/vagrant` directory within the Vagrant machine. So you can now **run the Yang-and-Smith pipeline**! For example (depending on which folders you’ve copied your data to), you might use a command like: 
 
---hybpiper_paralogs_directory 11_paralogs --outgroups_file outgroups.fasta --outgroups sesame
-
-
      `nextflow run yang-and-smith-rbgv-pipeline.nf -c yang-and-smith-rbgv.config --hybpiper_paralogs_directory /vagrant/data/11_paralogs/ --outgroups_file /vagrant/data/outgroups.fasta --outgroups sesame`
 
 
