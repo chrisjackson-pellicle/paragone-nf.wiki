@@ -49,4 +49,4 @@ For those interested, Nextflow generates compound bash commands with individual 
 [4]:https://www.vagrantup.com/downloads "Link to Vagrant for Mac"
 [5]:https://github.com/lanayotech/vagrant-manager/releases "Link to Vagrant Manager for Mac"
 [6]:https://github.com/chrisjackson-pellicle/paralogy_resolution_tutorial/wiki/Running-on-Linux "Link to Running on Linux Wiki"
-[7]: 
+[7]:https://github.com/chrisjackson-pellicle/paralogy_resolution_tutorial/blob/1d98f77cfa77eeec2fc9f8fcf01a6f49409ca61b/Vagrantfile "Link to Vagrantfile"
