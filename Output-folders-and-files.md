@@ -82,7 +82,9 @@ Your top-level results folder will be called `results`, unless you provided an a
 
   A text file containing a list of designated ingroup (`IN` in column 1) or outgroup (`OUT` in column 1) taxa, used by some of the paralogy resolution methods.
 
+- **`outgroup_coverage_report.tsv`**
 
+   A tab-separated-value file detailing outgroup coverage for each gene `fasta` file in your input directory. This file is produced by the first process in the pipeline; you can check this while the pipeline continues running to ensure you're happy with your outgroup selections, rather than waiting for the pipeline to complete. 
 
 [1]: http://trimal.cgenomics.org/ "Link to trimal website"
 [2]: https://bmcecolevol.biomedcentral.com/articles/10.1186/s12862-019-1350-2 "Link to HmmCleaner manuscript"
