@@ -21,7 +21,7 @@ To run the `yang-and-smith-rbgv-pipeline.nf` pipeline on a Linux system, all you
 
     ...to point towards the full path of the `yang-and-smith-rbgv.sif` container file you’ve just downloaded to your system e.g.
 
-    `container = 'file:///home/cjackson/yang-and-smith-rbgv.sif'`
+    `container = 'file:///home/cjackson/yang-and-smith-rbgv-latest.sif'`
 
     NOTE the `file://` prefix before the full path name. 
 
