@@ -9,11 +9,11 @@ To run the `yang-and-smith-rbgv-pipeline.nf` pipeline on a Linux system, all you
 1.  I’d recommend installing Singularity via the package manager [conda][3]. 
 2.  Once Singularity is installed, you can download the HybPiper Singularity container (file size 1.89 GB) using the command:
 
-    `singularity pull library://chrisjackson-pellicle/collection/yang-and-smith-rbgv:latest`. 
+    `singularity pull library://chrisjackson-pellicle/collection/yang-and-smith-rbgv:latest` 
 
 3.  Download the Nextflow pipeline and its associated config file by cloning this gitgub repo using the command:
 
-    `git clone https://github.com/chrisjackson-pellicle/paralogy_resolution_tutorial.git`.
+    `git clone https://github.com/chrisjackson-pellicle/paralogy_resolution_tutorial.git`
 
 4.  Open the Nextflow config file `yang-and-smith-rbgv.config` and change the lines:
 
