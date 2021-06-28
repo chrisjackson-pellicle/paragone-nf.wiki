@@ -11,6 +11,8 @@ To run the `yang-and-smith-rbgv-pipeline.nf` pipeline on a Linux system, all you
 
     `singularity pull library://chrisjackson-pellicle/collection/hybpiper-yang-and-smith-rbgv:latest` 
 
+    NOTE that the snippet `:latest` in the download command refers to the `tag` of the most up-to-date version of this container. When downloaded in this way, Singularity will automatically change the name of the container to `hybpiper-yang-and-smith-rbgv_latest.sif`.
+
 3.  Download the Nextflow pipeline and its associated config file by cloning this gitgub repo using the command:
 
     `git clone https://github.com/chrisjackson-pellicle/Yang-and-Smith-paralogy-resolution-tutorial.git`
