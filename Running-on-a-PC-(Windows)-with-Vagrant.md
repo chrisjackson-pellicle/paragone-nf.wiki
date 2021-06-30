@@ -44,4 +44,4 @@ Let me know if you run into any problems - I’m happy to help troubleshoot them
 [2]: https://www.vagrantup.com/downloads "Link to Vagrant download website"
 [3]: https://www.vagrantmanager.com/downloads/ "Link to Vagrant Manager for Windows documentation and download website"
 [6]: https://github.com/chrisjackson-pellicle/paralogy_resolution_tutorial/wiki/Running-on-Linux "Link to Running on Linux Wiki"
-[7]: https://github.com/chrisjackson-pellicle/paralogy_resolution_tutorial/blob/1d98f77cfa77eeec2fc9f8fcf01a6f49409ca61b/Vagrantfile "Link to Vagrantfile"
+[7]: https://raw.githubusercontent.com/chrisjackson-pellicle/Yang-and-Smith-paralogy-resolution/main/Vagrantfile "Link to Vagrantfile"
