@@ -15,7 +15,7 @@ To run the `yang-and-smith-rbgv-pipeline.nf` pipeline on a Linux system, all you
 
 3.  Download the Nextflow pipeline and its associated config file by cloning this gitgub repo using the command:
 
-    `git clone https://github.com/chrisjackson-pellicle/Yang-and-Smith-paralogy-resolution-tutorial.git`
+    `git clone https://github.com/chrisjackson-pellicle/Yang-and-Smith-paralogy-resolution.git`
 
 4.  Open the Nextflow config file `yang-and-smith-rbgv.config` and change the lines:
 
