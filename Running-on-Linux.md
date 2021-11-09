@@ -1,13 +1,13 @@
 **NOTE:** the following was tested with:
 
-- Nextflow version 20.04.1 build 5335 (does **NOT** work with version 19.01.0)
+- Nextflow version Nextflow version 21.04.1 build 5556
 - Java version openjdk 11.0.8-internal 2020-07-14
 
-To run the `yang-and-smith-rbgv-pipeline.nf` pipeline on a Linux system, all you need to install is [Nextflow][1] (requires Java version 8 or later) and [Singularity][2] version 3.2 or later (it might work with earlier versions on Singularity, but I haven’t tested it).
+To run the `yang-and-smith-rbgv-pipeline.nf` pipeline on a Linux system, all you need to install is [Nextflow][1] version 21.04.1 or later (requires Java version 8 or later) and [Singularity][2] version 3.2 or later (it might work with earlier versions on Singularity, but I haven’t tested it).
 
 
 1.  I’d recommend installing Singularity via the package manager [conda][3]. 
-2.  Once Singularity is installed, you can download the HybPiper-Yang-and-Smith Singularity container (file size 2.5 GB) using the command:
+2.  Once Singularity is installed, you can download the hybpiper-yang-and-smith-rbgv Singularity container (file size 2.4 GB) using the command:
 
     `singularity pull library://chrisjackson-pellicle/collection/hybpiper-yang-and-smith-rbgv:latest` 
 
