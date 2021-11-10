@@ -82,10 +82,6 @@ Your top-level results folder will be called `results`, unless you provided an a
 
   Contains fasta files of re-aligned sequences from RT alignments from the previous step.
 
-- **`in_and_outgroups_list.txt`**
-
-  A text file containing a list of designated ingroup (`IN` in column 1) or outgroup (`OUT` in column 1) taxa, used by some of the paralogy resolution methods.
-
 - **`outgroup_coverage_report.tsv`**
 
    A tab-separated-value file detailing outgroup coverage for each gene `fasta` file in your input directory. This file is produced by the first process in the pipeline; you can check this while the pipeline continues running to ensure you're happy with your outgroup selections, rather than waiting for the pipeline to complete. 
