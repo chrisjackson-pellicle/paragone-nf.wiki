@@ -88,7 +88,7 @@ Your top-level results folder will be called `results`, unless you provided an a
 
 - **`<your_external_outgroups_file>_sanitised.fasta`**
   
-  If you provided an fasta file with 'external' outgroup sequences, this file will contain the same sequences with 'sanitised' names as required by the pipeline; this involves replacing any dots in the sample name or genome with underscores.
+  If you provided a fasta file with 'external' outgroup sequences, this file will contain the same sequences with 'sanitised' names as required by the pipeline; this involves replacing any dots in the sample name or genome with underscores.
 
 [1]: http://trimal.cgenomics.org/ "Link to trimal website"
 [2]: https://bmcecolevol.biomedcentral.com/articles/10.1186/s12862-019-1350-2 "Link to HmmCleaner manuscript"
