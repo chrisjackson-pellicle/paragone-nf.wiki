@@ -92,6 +92,7 @@ Your top-level results folder will be called `results`, unless you provided an a
 
 [1]: http://trimal.cgenomics.org/ "Link to trimal website"
 [2]: https://bmcecolevol.biomedcentral.com/articles/10.1186/s12862-019-1350-2 "Link to HmmCleaner manuscript"
+[4]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4209138/ "Link to the Yang and Smith 2014 manuscript"
 [3]: http://www.iqtree.org/ "Link to IQtree website"
 [5]: https://mafft.cbrc.jp/alignment/software/ "Link to mafft website"
 [6]: https://www.ebi.ac.uk/seqdb/confluence/display/JDSAT/Clustal+Omega+Help+and+Documentation "Link to Clustal Omega website"
