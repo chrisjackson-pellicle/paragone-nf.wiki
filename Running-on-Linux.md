@@ -6,7 +6,9 @@
 To run the `yang-and-smith-rbgv-pipeline.nf` pipeline on a Linux system, all you need to install is [Nextflow][1] version 21.04.1 or later (requires Java version 8 or later) and [Singularity][2] version 3.2 or later (it might work with earlier versions on Singularity, but I haven’t tested it).
 
 
-1.  I’d recommend installing Singularity via the package manager [conda][3]. 
+1. I recommend installing Singularity by compiling it from source code and installing as root. For instructions on how to do this, see [here][5]. Although you can install Singularity via the package manager [conda][3], the conda version has some restrictions that can cause problems on some Linux distributions (for further reading, see [here][6] and [here][7]).
+
+
 2.  Once Singularity is installed, you can download the hybpiper-yang-and-smith-rbgv Singularity container (file size 2.4 GB) using the command:
 
     `singularity pull library://chrisjackson-pellicle/collection/hybpiper-yang-and-smith-rbgv:latest` 
@@ -52,3 +54,6 @@ You could then run the pipeline using the command e.g.:
 [2]:https://sylabs.io/guides/3.7/admin-guide/installation.html#installation-on-linux "Link to Singularity website"
 [3]:https://anaconda.org/conda-forge/singularity "Link to conda Singularity"
 [4]:https://github.com/chrisjackson-pellicle/paralogy_resolution_tutorial#pipeline-parameters-and-options "Link to pipeline options and parameters"
+[5]:https://sylabs.io/guides/3.8/user-guide/quick_start.html#quick-installation-steps "Link to Singularity install instructions"
+[6]:https://sylabs.io/guides/3.6/admin-guide/installation.html#unprivileged-non-setuid-installation
+[7]:https://sylabs.io/guides/3.6/admin-guide/user_namespace.html#userns
