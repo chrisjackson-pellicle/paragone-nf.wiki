@@ -13,16 +13,16 @@ To run the pipeline on a PC (Windows), you can use a virtual machine running Lin
 2. Install [Vagrant for Windows][2]. This is just a standard Windows click-through install.
 3. Install a plugin for resizing the hard disk size of Vagrant machines using the command `vagrant plugin install vagrant-disksize`.
 4. OPTIONAL: install [Vagrant Manager for Windows][3]. This program provides a handy GUI for managing Vagrant machines e.g. viewing those currently running, starting and stopping them, etc. This is just a standard Windows click-through install.
-5. Create a directory to be used for your Vagrant virtual machine e.g. open a Windows Command Prompt, change to the `Desktop` directory (or wherever you'd like to create a new directory) and type `mkdir yang-and-smith-vagrant-vm & cd yang-and-smith-vagrant-vm`.
+5. Create a directory to be used for your Vagrant virtual machine e.g. open a Windows Command Prompt, change to the `Desktop` directory (or wherever you'd like to create a new directory) and type `mkdir paragone-vagrant-vm & cd paragone-vagrant-vm`.
 6. Copy the provided Vagrant file into the directory you’ve created. The Vagrant file can be obtained by downloading this repo from the main page; the required file is simply called Vagrantfile. Alternatively, you can copy the content [here][7] to a text file, and save it as Vagrantfile (note the lack of file extension).
 7. Open `Vagrantfile` in a text editor, and change the line `vb.memory = "5120"` and `vb.cpus = "4"` to match the amount of RAM (here 5120 MB or 5GB) and the number of CPUs you’d like your virtual machine to have. You’ll probably want to use fewer CPUs and less RAM than available on your host machine, so that there are sufficient resources to still run Windows without bogging down. Save the file.
 8. By default, the HDD drive size for the Vagrant machine is set to ~20 GB. If you need more for your analysis this can be expanded. In the `Vagrantfile`, change the line `config.disksize.size = '20GB'` to the larger size required (e.g. ‘30GB'). Save the file.
 9. In the directory containing `Vagrantfile`, type the command `vagrant up` and press enter. The first time you run this command it’ll download the appropriate Vagrant “box” containing Ubuntu 18.04 with Singularity installed. It’ll then install Nextflow, and launch the virtual machine.
 10. Connect to the virtual machine using the command `vagrant ssh`.
-11. By default, the directory (eg. `yang-and-smith-vagrant-vm`) containing the `Vagrantfile` in your host OS (OSX) will be mounted inside the Vagrant machine at the path `/vagrant/`. So, you can create a subfolder within the directory `yang-and-smith-vagrant-vm` called `data` via Finder, and just drag-and-drop data (e.g. single-gene `.fasta` files folders and outgroup `.fasta` files) into `yang-and-smith-vagrant-vm/data`. These will then be available in the Vagrant machine at `/vagrant/data/`.
-12. The pipeline script `yang-and-smith-rbgv-pipeline.nf` and its config file `yang-and-smith-rbgv.config` will already be in the `/home/vagrant/bin/Yang-and-Smith-paralogy-resolution/` directory within the Vagrant machine. So you can now **run the Yang-and-Smith pipeline**! For example (depending on which folders you’ve copied your data to), you might use a command like: 
+11. By default, the directory (eg. `paragone-vagrant-vm`) containing the `Vagrantfile` in your host OS (OSX) will be mounted inside the Vagrant machine at the path `/vagrant/`. So, you can create a subfolder within the directory `paragone-vagrant-vm` called `data` via Finder, and just drag-and-drop data (e.g. single-gene `.fasta` files folders and outgroup `.fasta` files) into `paragone-vagrant-vm/data`. These will then be available in the Vagrant machine at `/vagrant/data/`.
+12. The pipeline script `paragone.nf` and its config file `paragone.config` will already be in the `/home/vagrant/bin/paragone/` directory within the Vagrant machine. So you can now **run the pipeline**! For example (depending on which folders you’ve copied your data to), you might use a command like: 
 
-     `nextflow run ~/bin/Yang-and-Smith-paralogy-resolution/yang-and-smith-rbgv-pipeline.nf -c ~/bin/Yang-and-Smith-paralogy-resolution/yang-and-smith-rbgv.config --hybpiper_paralogs_directory /vagrant/data/11_paralogs/ --outgroups_file /vagrant/data/outgroups.fasta --outgroups sesame`
+     `nextflow run ~/bin/paragone/paragone.nf -c ~/bin/paragone/paragone.config --hybpiper_paralogs_directory /vagrant/data/11_paralogs/ --outgroups_file /vagrant/data/outgroups.fasta --outgroups sesame`
 
 **NOTES:**
 
@@ -43,5 +43,5 @@ Let me know if you run into any problems - I’m happy to help troubleshoot them
 [1]: https://www.virtualbox.org/wiki/Downloads "Link to VirtualBox download website"
 [2]: https://www.vagrantup.com/downloads "Link to Vagrant download website"
 [3]: https://www.vagrantmanager.com/downloads/ "Link to Vagrant Manager for Windows documentation and download website"
-[6]: https://github.com/chrisjackson-pellicle/paralogy_resolution_tutorial/wiki/Running-on-Linux "Link to Running on Linux Wiki"
-[7]: https://raw.githubusercontent.com/chrisjackson-pellicle/Yang-and-Smith-paralogy-resolution/main/Vagrantfile "Link to Vagrantfile"
+[6]: https://github.com/chrisjackson-pellicle/paragone-nf/wiki/Running-on-Linux "Link to Running on Linux Wiki"
+[7]: https://raw.githubusercontent.com/chrisjackson-pellicle/pargone-nf/main/Vagrantfile "Link to Vagrantfile"
