@@ -19,7 +19,7 @@ Unfortunately, the [Singularity port][1] for macOS has a [bug](#singularity-for-
 11.  By default, the directory (eg. `paragone-vagrant-vm`) containing the `Vagrantfile` in your host OS (macOS) will be mounted inside the Vagrant machine at the path `/vagrant/`. So, you can create a subfolder within the directory `paragone-vagrant-vm` called `data` via Finder, and just drag-and-drop data (e.g. single-gene `.fasta` files folders and outgroup `.fasta` files) into `paragone-vagrant-vm/data`. These will then be available in the Vagrant machine at `/vagrant/data/`.
 12.  The pipeline script `paragone.nf` and its config file `paragone.config` will already be in the `/home/vagrant/bin/paragone/` directory within the Vagrant machine. So you can now **run the pipeline**! For example (depending on which folders you’ve copied your data to), you might use a command like: 
 
-     `nextflow run ~/bin/paragone/paragone.nf -c ~/bin/paragone/paragone.config --hybpiper_paralogs_directory /vagrant/data/11_paralogs/ --outgroups_file /vagrant/data/outgroups.fasta --outgroups sesame`
+     `nextflow run ~/bin/paragone-nf/paragone.nf -c ~/bin/paragone/paragone.config --hybpiper_paralogs_directory /vagrant/data/11_paralogs/ --outgroups_file /vagrant/data/outgroups.fasta --outgroups sesame`
 
 
 **NOTES**: 
