@@ -47,7 +47,7 @@ See full options [here][4].
 
 You could then run the pipeline using the command e.g.:
 
-    nextflow run paragone.nf -c paragone.config --hybpiper_paralogs_directory 11_paralogs --outgroups_file outgroups.fasta --outgroups sesame
+    nextflow run paragone.nf -c paragone.config --hybpiper_paralogs_directory 11_paralogs --external_outgroups_file outgroups.fasta --outgroups sesame
 
 
 [1]:https://www.nextflow.io/ "Link to Nextflow website"
