@@ -47,8 +47,9 @@ See full options [here][4].
 
 You could then run the pipeline using the command e.g.:
 
-    nextflow run paragone.nf -c paragone.config --hybpiper_paralogs_directory 11_paralogs --external_outgroups_file outgroups.fasta --outgroups sesame
-
+```
+nextflow run paragone.nf -c paragone.config -profile standard_singularity --gene_fasta_directory 11_paralogs --external_outgroups_file outgroups.fasta --outgroups sesame --mo --mi --rt
+```
 
 [1]:https://www.nextflow.io/ "Link to Nextflow website"
 [2]:https://sylabs.io/guides/3.7/admin-guide/installation.html#installation-on-linux "Link to Singularity website"
