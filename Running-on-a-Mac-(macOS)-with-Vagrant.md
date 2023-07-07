@@ -21,7 +21,6 @@ Unfortunately, the [Singularity port][1] for macOS has a [bug](#singularity-for-
 
 ```
 nextflow run ~/bin/paragone-nf/paragone.nf -c ~/bin/paragone-nf/paragone.config --gene_fasta_directory /vagrant/data/11_paralogs/ --external_outgroups_file /vagrant/data/outgroups.fasta --outgroups sesame --mo --mi --rt
-
 ```
 
 **NOTES**: 
