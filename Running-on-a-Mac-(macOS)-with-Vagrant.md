@@ -20,7 +20,7 @@ Unfortunately, the [Singularity port][1] for macOS has a [bug](#singularity-for-
 12.  The pipeline script `paragone.nf` and its config file `paragone.config` will already be in the `/home/vagrant/bin/paragone-nf/` directory within the Vagrant machine. So you can now **run the pipeline**! For example (depending on which folders you’ve copied your data to), you might use a command like: 
 
 ```
-nextflow run ~/bin/paragone-nf/paragone.nf -c ~/bin/paragone-nf/paragone.config --gene_fasta_directory /vagrant/data/11_paralogs/ --external_outgroups_file /vagrant/data/outgroups.fasta --outgroups sesame --mo --mi --rt
+nextflow run ~/bin/paragone-nf/paragone.nf -c ~/bin/paragone-nf/paragone.config -profile standard_singularity --gene_fasta_directory /vagrant/data/11_paralogs/ --external_outgroups_file /vagrant/data/outgroups.fasta --outgroups sesame --mo --mi --rt
 ```
 
 **NOTES**: 
