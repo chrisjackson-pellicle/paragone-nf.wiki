@@ -6,8 +6,8 @@ By [default][2], if you run the `paragone.nf` script without specifying a profil
 
      standard {
              process {
-                 withName: ALIGN_AND_HMMCLEAN_02 {
-                     cpus = { 2 * task.attempt }
+                 withName: CHECK_AND_ALIGN {
+                     cpus = { 2 }
                      memory = { 2.GB * task.attempt }
                      errorStrategy  = { task.exitStatus in 137..143 ? 'retry' : 'terminate' }
                      maxRetries = 3
@@ -15,27 +15,28 @@ By [default][2], if you run the `paragone.nf` script without specifying a profil
 
                  ...(some processes not shown)...
 
-                 withName: MASK_TIPS_05 {
-                     cpus = { 2 * task.attempt }
-                     memory = { 1.GB * task.attempt }
+                 withName: FINAL_ALIGNMENTS {
+                     cpus = { 2 }
+                     memory = { 2.GB * task.attempt }
                      errorStrategy  = { task.exitStatus in 137..143 ? 'retry' : 'terminate' }
                      maxRetries = 3
-                 ...etc
+                 }
 
-Here, you can see that there are specific resources allocated to the processes `ALIGN_AND_HMMCLEAN_02` and `MASK_TIPS_05`. As you might expect (and can directly view by opening the `paragone.nf` script in a text editor), these processes execute scripts performing alignments and phylogenetic tree manipulation, respectively. If you are editing the `standard` profile to better suit the resources on your local machine, the main values to change will be the number of **cpus**  and the **memory** (RAM). 
+Here, you can see that there are specific resources allocated to the processes `CHECK_AND_ALIGN` and `FINAL_ALIGNMENTS`. As you might expect (and can directly view by opening the `paragone.nf` script in a text editor), these processes execute `ParaGone` commands performing checking and alignment steps, respectively. If you are editing the `standard` profile to better suit the resources on your local machine, the main values to change will be the number of **cpus**  and the **memory** (RAM). 
 
-If you look at the `slurm` profile:
+If you look at the `slurm_singularity` profile:
 
-     slurm {
+     slurm_singularity {
         process {
-            withName: ALIGN_AND_HMMCLEAN_02 {
-                cpus = { 10 * task.attempt }
-                memory = { 30.GB * task.attempt }
+            withName: CHECK_AND_ALIGN {
+                cpus = { 2 }
+                memory = { 2.GB * task.attempt }
                 errorStrategy  = { task.exitStatus in 137..143 ? 'retry' : 'terminate' }
                 maxRetries = 3
                 time = '24h'
             }
-     ...etc
+         
+            ...etc
 
 ...you'll see there's an extra important parameter: **time**. Most HPC scheduling systems require the user to specify a desired wall-time; you might need a bit of trial and error to work out the appropriate time requests for you given dataset and the wall-time limits of your HPC. Other options can also be specified as described in the Nextflow documentation [here][3]. 
  
